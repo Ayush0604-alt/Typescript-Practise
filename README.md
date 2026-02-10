@@ -3,8 +3,11 @@ This repository has been created for understanding typescript.I will be adding m
 
 //Installation and configuartion
 >npm init : initialize npm in your project.
->npm install --save-dev typescript:install typescript dependencies
+
+>npm install --save-dev typescript:install typescript dependencies.
+
 >npx tsc --init:initialize typescript configuration
+
 //Remove comment of src and dist in your tsconfig.json file.You will create your .ts file in src and the output .js will be stored in dist.
 //to compile
 >npx tsc: compile all .ts file into .js

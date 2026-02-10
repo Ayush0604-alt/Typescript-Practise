@@ -60,3 +60,4 @@ console.log(y);
 /*Create a function safeParse(input: string): unknown
 Return parsed JSON using JSON.parse().
 Then safely check if it has property "name". */
+
